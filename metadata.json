@@ -1,0 +1,5 @@
+{
+  "name": "Culinary Compass: AI Recipe Finder",
+  "description": "An AI-powered recipe finder that suggests delicious meals based on the ingredients you have on hand. Enter your ingredients and let Culinary Compass guide you to your next culinary adventure.",
+  "requestFramePermissions": []
+}
